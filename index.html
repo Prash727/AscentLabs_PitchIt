@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sockrates: find your other sock</title>
+  <meta name="description" content="A tiny washable tag and app that finds your missing socks.">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav wrap">
+    <a class="logo" href="#top">Sockrates</a>
+    <nav aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div>
+        <h1>Sockrates</h1>
+        <p class="tagline">Know thy other sock.</p>
+        <p>A tiny washable tag and an app that find the sock your washing machine swears it never saw.</p>
+        <a class="button" href="#pricing">Reunite my socks</a>
+      </div>
+      <div class="finder">
+        <div class="radar" aria-hidden="true"><span class="home">🧦</span><span class="lost">🧦</span></div>
+        <button class="button alt" id="ping" type="button">Ping the lost sock</button>
+        <p id="result" role="status">Left sock: missing for 3 days.</p>
+      </div>
+    </section>
+
+    <div id="features">
+      <section class="feature wrap">
+        <h2>A ping you can hear through a duvet</h2>
+        <p>Tap once and the tag chirps. Follow the sound to the duvet cover, the trouser leg or the dog.</p>
+      </section>
+      <section class="feature band">
+        <div class="wrap">
+          <h2>Survives 300 washes</h2>
+          <p>Sealed, coin-thin and soft-edged. Hot water, spin cycles and monsoon drying are all fine by it.</p>
+        </div>
+      </section>
+      <section class="feature wrap">
+        <h2>Matchmaking for your drawer</h2>
+        <p>The app remembers which socks belong together and tells you when you leave home wearing a mismatch.</p>
+      </section>
+    </div>
+
+    <section id="pricing" class="section wrap">
+      <h2>Pick your level of sock wisdom</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Curious</h3>
+          <p class="price">₹499</p>
+          <ul><li>4 tags (2 pairs)</li><li>Sound ping</li><li>Free app</li></ul>
+          <button class="button" type="button" data-plan="Curious">Get Curious</button>
+        </article>
+        <article class="card best">
+          <h3>Philosopher</h3>
+          <p class="price">₹1,299</p>
+          <ul><li>12 tags (6 pairs)</li><li>Mismatch alerts</li><li>Family sharing</li></ul>
+          <button class="button" type="button" data-plan="Philosopher">Get Philosopher</button>
+        </article>
+        <article class="card">
+          <h3>Hostel Sage</h3>
+          <p class="price">₹2,999</p>
+          <ul><li>40 tags (20 pairs)</li><li>Roommate blame log</li><li>Priority support</li></ul>
+          <button class="button" type="button" data-plan="Hostel Sage">Get Hostel Sage</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="reviews" class="section wrap">
+      <h2>Reunions we are proud of</h2>
+      <div class="cards">
+        <figure class="card"><blockquote>I found a sock from 2023. We both cried.</blockquote><figcaption>Priya N., recovering single-sock wearer</figcaption></figure>
+        <figure class="card"><blockquote>It was in my roommate’s shoe. I have questions.</blockquote><figcaption>Arjun M., engineering student</figcaption></figure>
+        <figure class="card"><blockquote>My son can no longer claim the socks “just vanished”.</blockquote><figcaption>Farah K., parent of one</figcaption></figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p class="logo">Sockrates</p>
+      <p>A fictional product made for a landing page project. Testimonials are invented.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog id="order">
+    <h2 id="order-title"></h2>
+    <p>Sockrates isn’t real yet, so nothing was charged and your socks remain at large.</p>
+    <form method="dialog"><button class="button">Close</button></form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>

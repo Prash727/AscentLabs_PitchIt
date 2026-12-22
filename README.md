@@ -1,0 +1,17 @@
+# Sockrates: know thy other sock
+
+A responsive landing page for a fictional product: a washable tag and app that find missing socks.
+
+**Live site:** _add your link here_
+
+![Screenshot of the Sockrates landing page](screenshot.png)
+
+## What's on the page
+Hero with call to action, three feature sections, three pricing plans, testimonials and a footer.
+Extras: smooth scrolling, hover animations, a "ping the lost sock" demo, a plan pop-up and reduced-motion support.
+
+## Run it
+No build step. Open `index.html` in a browser, or run `python -m http.server` and visit http://localhost:8000.
+
+## Built with
+Semantic HTML, CSS Grid and Flexbox, a little JavaScript, and the Bricolage Grotesque font.
