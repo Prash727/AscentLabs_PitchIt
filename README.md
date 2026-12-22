@@ -2,7 +2,7 @@
 
 A responsive landing page for a fictional product: a washable tag and app that find missing socks.
 
-**Live site:** _add your link here_
+**Live site:** https://prash727.github.io/AscentLabs_PitchIt/
 
 ![Screenshot of the Sockrates landing page](screenshot.png)
 
