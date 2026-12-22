@@ -11,7 +11,9 @@ Hero with call to action, three feature sections, three pricing plans, testimoni
 Extras: smooth scrolling, hover animations, a "ping the lost sock" demo, a plan pop-up and reduced-motion support.
 
 ## Run it
-No build step. Open `index.html` in a browser, or run `python -m http.server` and visit http://localhost:8000.
+Visit the live site: https://prash727.github.io/AscentLabs_PitchIt/
+
+To run it locally, no build step is needed. Open `index.html` in a browser, or run `python -m http.server` and visit http://localhost:8000.
 
 ## Built with
 Semantic HTML, CSS Grid and Flexbox, a little JavaScript, and the Bricolage Grotesque font.
